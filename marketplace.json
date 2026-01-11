@@ -1,0 +1,81 @@
+{
+  "name": "tuna-official",
+  "displayName": "Tuna AI Platform",
+  "description": "完全自律型AI開発オペレーションプラットフォーム",
+  "author": "Tuna Team",
+  "repository": "https://github.com/hir0naka/Breakout",
+  "plugins": [
+    {
+      "name": "tuna-full",
+      "version": "2.0.0",
+      "displayName": "Tuna Full Package",
+      "description": "完全パッケージ - 25+ Agents, 22 Skills, 50+ Commands を含む",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-full-2.0.0.zip",
+      "tags": ["agents", "skills", "commands", "hooks", "complete"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-coding-agents",
+      "version": "2.0.0",
+      "displayName": "Tuna Coding Agents",
+      "description": "9個のコーディング用エージェント - コード生成、レビュー、デプロイなど",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-coding-agents-2.0.0.zip",
+      "tags": ["agents", "coding", "development"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-business-agents",
+      "version": "2.0.0",
+      "displayName": "Tuna Business Agents",
+      "description": "16個のビジネス用エージェント - マーケティング、営業、分析など",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-business-agents-2.0.0.zip",
+      "tags": ["agents", "business", "marketing"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-skills",
+      "version": "2.0.0",
+      "displayName": "Tuna Skills",
+      "description": "22個の開発スキル - 開発効率を劇的に向上",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-skills-2.0.0.zip",
+      "tags": ["skills", "development", "productivity"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-commands",
+      "version": "2.0.0",
+      "displayName": "Tuna Commands",
+      "description": "50以上のスラッシュコマンド - ワンコマンドで複雑な作業を完了",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-commands-2.0.0.zip",
+      "tags": ["commands", "automation", "productivity"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-hooks",
+      "version": "2.0.0",
+      "displayName": "Tuna Hooks",
+      "description": "Pre/Post Tool Hooks - ワークフローを完全自動化",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-hooks-2.0.0.zip",
+      "tags": ["hooks", "automation", "workflow"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-sensei",
+      "version": "2.0.0",
+      "displayName": "Tuna Sensei",
+      "description": "Udemy講座作成専用エージェント - コンテンツ作成を自動化",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-sensei-2.0.0.zip",
+      "tags": ["agents", "education", "content"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "tuna-guardian",
+      "version": "2.0.0",
+      "displayName": "Tuna Guardian",
+      "description": "障害対応専用エージェント - インシデント管理を自動化",
+      "downloadUrl": "https://raw.githubusercontent.com/hir0naka/Breakout/main/plugins/tuna-guardian-2.0.0.zip",
+      "tags": ["agents", "monitoring", "incident"],
+      "license": "Apache-2.0"
+    }
+  ]
+}
